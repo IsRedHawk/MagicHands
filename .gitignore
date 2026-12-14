@@ -1,0 +1,10 @@
+/*
+
+!/.gitignore
+!/Source/
+
+/Source/**
+!/Source/**/
+!/Source/**/*.cpp
+!/Source/**/*.h
+!/Source/**/*.cs
